@@ -1,0 +1,14 @@
+{"id": 1, "source": "a.txt", "line": 1, "text": "今天我們進行人工智慧实验,记录数据.", "quality_score": 100.0}
+{"id": 2, "source": "a.txt", "line": 2, "text": "ABC123,这是一條全角文本!", "quality_score": 87.14}
+{"id": 3, "source": "a.txt", "line": 3, "text": "ABC123,这是一条全角文本!", "quality_score": 87.14}
+{"id": 4, "source": "a.txt", "line": 4, "text": "本研究采用严格的实验流程记录每轮模型训练结果与误差分布.", "quality_score": 100.0}
+{"id": 6, "source": "a.txt", "line": 6, "text": "这是用于演示的****以及*****,不涉及真实个人资料.", "quality_score": 70.0}
+{"id": 7, "source": "a.txt", "line": 7, "text": "正常文本含有零宽字符和空白.", "quality_score": 90.0}
+{"id": 9, "source": "a.txt", "line": 9, "text": "哈哈哈哈哈哈哈哈!", "quality_score": 85.0}
+{"id": 11, "source": "a.txt", "line": 11, "text": "台湾学习资源与图书館.", "quality_score": 100.0}
+{"id": 13, "source": "sub/b.jsonl", "line": 2, "text": "跨文件批处理:这是一个独立的高质量记录.", "quality_score": 100.0}
+{"id": 14, "source": "sub/b.jsonl", "line": 3, "text": "***与*********", "quality_score": 60.0}
+{"id": 17, "source": "sub/b.jsonl", "line": 6, "text": "多行 文本会合并成一行.", "quality_score": 100.0}
+{"id": 18, "source": "sub/b.jsonl", "line": 7, "text": "<script>alert(1)</script>是示例标签", "quality_score": 76.52}
+{"id": 21, "source": "sub/c.txt", "line": 1, "text": "UTF-8 正常记录:中文编码兼容性测试.", "quality_score": 92.94}
+{"id": 23, "source": "sub/c.txt", "line": 3, "text": "错误之后仍然可以继续处理下一条中文记录.", "quality_score": 100.0}

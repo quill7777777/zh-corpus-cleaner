@@ -1,0 +1,11 @@
+{
+  "punctuation": "ascii",
+  "script": "t2s-basic",
+  "near_threshold": 0.82,
+  "near_min_chars": 10,
+  "near_enabled": true,
+  "sensitive_action": "mask",
+  "min_score": 35,
+  "jsonl_field": "text",
+  "strip_invisible": true
+}

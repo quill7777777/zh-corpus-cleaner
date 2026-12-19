@@ -1,0 +1,769 @@
+{
+  "schema_version": 1,
+  "tool_version": "1.0.0",
+  "config": {
+    "punctuation": "ascii",
+    "script": "t2s-basic",
+    "near_threshold": 0.82,
+    "near_min_chars": 10,
+    "near_enabled": true,
+    "sensitive_action": "mask",
+    "min_score": 35,
+    "jsonl_field": "text",
+    "strip_invisible": true
+  },
+  "script_note": "有限单字映射；非完整繁简转换",
+  "summary": {
+    "files": 3,
+    "input_records": 23,
+    "counts": {
+      "kept": 14,
+      "empty": 1,
+      "invalid": 5,
+      "exact_duplicate": 1,
+      "near_duplicate": 1,
+      "sensitive_dropped": 0,
+      "low_quality": 1
+    },
+    "retention_rate": 0.608696,
+    "scored_records": 18,
+    "mean_score_all_valid": 81.04,
+    "mean_score_kept": 89.2,
+    "flagged_records": 2,
+    "sensitive_hit_count": 5,
+    "sensitive_dictionary_size": 4,
+    "changes": {
+      "nfc_changed": 0,
+      "width_changed": 23,
+      "punct_changed": 11,
+      "script_changed": 15,
+      "whitespace_changed": 2,
+      "removed_control": 2
+    }
+  },
+  "sensitive_terms": {
+    "test_flag": 1,
+    "占位测试词": 1,
+    "模拟禁词": 1,
+    "测试词": 2
+  },
+  "files": [
+    {
+      "source": "a.txt",
+      "records": 11,
+      "counts": {
+        "kept": 8,
+        "near_duplicate": 1,
+        "empty": 1,
+        "low_quality": 1
+      }
+    },
+    {
+      "source": "sub/b.jsonl",
+      "records": 9,
+      "counts": {
+        "exact_duplicate": 1,
+        "kept": 4,
+        "invalid": 4
+      }
+    },
+    {
+      "source": "sub/c.txt",
+      "records": 3,
+      "counts": {
+        "kept": 2,
+        "invalid": 1
+      }
+    }
+  ],
+  "records": [
+    {
+      "id": 1,
+      "source": "a.txt",
+      "line": 1,
+      "original_length": 19,
+      "normalized_length": 18,
+      "changes": {
+        "nfc_changed": 0,
+        "width_changed": 2,
+        "punct_changed": 1,
+        "script_changed": 6,
+        "whitespace_changed": 1
+      },
+      "quality_score": 100.0,
+      "metrics": {
+        "length": 18,
+        "alnum": 16,
+        "han": 16,
+        "han_ratio": 1.0,
+        "repeat_excess": 0,
+        "unusual_chars": 0,
+        "penalties": {
+          "short": 0.0,
+          "low_han_ratio": 0.0,
+          "repeated_chars": 0.0,
+          "control_chars": 0.0,
+          "sensitive": 0.0,
+          "no_alnum": 0.0
+        }
+      },
+      "sensitive_hits": [],
+      "status": "kept",
+      "output_line": 1,
+      "masked": false
+    },
+    {
+      "id": 2,
+      "source": "a.txt",
+      "line": 2,
+      "original_length": 16,
+      "normalized_length": 16,
+      "changes": {
+        "nfc_changed": 0,
+        "width_changed": 8,
+        "punct_changed": 0,
+        "script_changed": 1,
+        "whitespace_changed": 0
+      },
+      "quality_score": 87.14,
+      "metrics": {
+        "length": 16,
+        "alnum": 14,
+        "han": 8,
+        "han_ratio": 0.5714,
+        "repeat_excess": 0,
+        "unusual_chars": 0,
+        "penalties": {
+          "short": 0.0,
+          "low_han_ratio": 12.86,
+          "repeated_chars": 0.0,
+          "control_chars": 0.0,
+          "sensitive": 0.0,
+          "no_alnum": 0.0
+        }
+      },
+      "sensitive_hits": [],
+      "status": "kept",
+      "output_line": 2,
+      "masked": false
+    },
+    {
+      "id": 3,
+      "source": "a.txt",
+      "line": 3,
+      "original_length": 16,
+      "normalized_length": 16,
+      "changes": {
+        "nfc_changed": 0,
+        "width_changed": 0,
+        "punct_changed": 0,
+        "script_changed": 0,
+        "whitespace_changed": 0
+      },
+      "quality_score": 87.14,
+      "metrics": {
+        "length": 16,
+        "alnum": 14,
+        "han": 8,
+        "han_ratio": 0.5714,
+        "repeat_excess": 0,
+        "unusual_chars": 0,
+        "penalties": {
+          "short": 0.0,
+          "low_han_ratio": 12.86,
+          "repeated_chars": 0.0,
+          "control_chars": 0.0,
+          "sensitive": 0.0,
+          "no_alnum": 0.0
+        }
+      },
+      "sensitive_hits": [],
+      "status": "kept",
+      "output_line": 3,
+      "masked": false
+    },
+    {
+      "id": 4,
+      "source": "a.txt",
+      "line": 4,
+      "original_length": 28,
+      "normalized_length": 28,
+      "changes": {
+        "nfc_changed": 0,
+        "width_changed": 0,
+        "punct_changed": 1,
+        "script_changed": 0,
+        "whitespace_changed": 0
+      },
+      "quality_score": 100.0,
+      "metrics": {
+        "length": 28,
+        "alnum": 27,
+        "han": 27,
+        "han_ratio": 1.0,
+        "repeat_excess": 0,
+        "unusual_chars": 0,
+        "penalties": {
+          "short": 0.0,
+          "low_han_ratio": 0.0,
+          "repeated_chars": 0.0,
+          "control_chars": 0.0,
+          "sensitive": 0.0,
+          "no_alnum": 0.0
+        }
+      },
+      "sensitive_hits": [],
+      "status": "kept",
+      "output_line": 4,
+      "masked": false
+    },
+    {
+      "id": 5,
+      "source": "a.txt",
+      "line": 5,
+      "original_length": 28,
+      "normalized_length": 28,
+      "changes": {
+        "nfc_changed": 0,
+        "width_changed": 0,
+        "punct_changed": 1,
+        "script_changed": 0,
+        "whitespace_changed": 0
+      },
+      "quality_score": 100.0,
+      "metrics": {
+        "length": 28,
+        "alnum": 27,
+        "han": 27,
+        "han_ratio": 1.0,
+        "repeat_excess": 0,
+        "unusual_chars": 0,
+        "penalties": {
+          "short": 0.0,
+          "low_han_ratio": 0.0,
+          "repeated_chars": 0.0,
+          "control_chars": 0.0,
+          "sensitive": 0.0,
+          "no_alnum": 0.0
+        }
+      },
+      "sensitive_hits": [],
+      "status": "near_duplicate",
+      "duplicate_of": 4,
+      "similarity": 0.857143
+    },
+    {
+      "id": 6,
+      "source": "a.txt",
+      "line": 6,
+      "original_length": 29,
+      "normalized_length": 29,
+      "changes": {
+        "nfc_changed": 0,
+        "width_changed": 1,
+        "punct_changed": 1,
+        "script_changed": 0,
+        "whitespace_changed": 0
+      },
+      "quality_score": 70.0,
+      "metrics": {
+        "length": 29,
+        "alnum": 27,
+        "han": 27,
+        "han_ratio": 1.0,
+        "repeat_excess": 0,
+        "unusual_chars": 0,
+        "penalties": {
+          "short": 0.0,
+          "low_han_ratio": 0.0,
+          "repeated_chars": 0.0,
+          "control_chars": 0.0,
+          "sensitive": 30.0,
+          "no_alnum": 0.0
+        }
+      },
+      "sensitive_hits": [
+        {
+          "word": "模拟禁词",
+          "start": 7,
+          "end": 11
+        },
+        {
+          "word": "占位测试词",
+          "start": 13,
+          "end": 18
+        },
+        {
+          "word": "测试词",
+          "start": 15,
+          "end": 18
+        }
+      ],
+      "status": "kept",
+      "output_line": 5,
+      "masked": true
+    },
+    {
+      "id": 7,
+      "source": "a.txt",
+      "line": 7,
+      "original_length": 16,
+      "normalized_length": 14,
+      "changes": {
+        "nfc_changed": 0,
+        "width_changed": 0,
+        "removed_control": 2,
+        "punct_changed": 1,
+        "script_changed": 0,
+        "whitespace_changed": 0
+      },
+      "quality_score": 90.0,
+      "metrics": {
+        "length": 14,
+        "alnum": 13,
+        "han": 13,
+        "han_ratio": 1.0,
+        "repeat_excess": 0,
+        "unusual_chars": 0,
+        "penalties": {
+          "short": 0.0,
+          "low_han_ratio": 0.0,
+          "repeated_chars": 0.0,
+          "control_chars": 10.0,
+          "sensitive": 0.0,
+          "no_alnum": 0.0
+        }
+      },
+      "sensitive_hits": [],
+      "status": "kept",
+      "output_line": 6,
+      "masked": false
+    },
+    {
+      "id": 8,
+      "source": "a.txt",
+      "line": 8,
+      "original_length": 0,
+      "normalized_length": 0,
+      "changes": {
+        "nfc_changed": 0,
+        "punct_changed": 0,
+        "script_changed": 0,
+        "whitespace_changed": 0
+      },
+      "quality_score": 0.0,
+      "metrics": {
+        "length": 0,
+        "alnum": 0,
+        "han": 0,
+        "han_ratio": 0.0,
+        "repeat_excess": 0,
+        "unusual_chars": 0,
+        "penalties": {
+          "short": 20.0,
+          "low_han_ratio": 30.0,
+          "repeated_chars": 0.0,
+          "control_chars": 0.0,
+          "sensitive": 0.0,
+          "no_alnum": 40.0
+        }
+      },
+      "sensitive_hits": [],
+      "status": "empty"
+    },
+    {
+      "id": 9,
+      "source": "a.txt",
+      "line": 9,
+      "original_length": 9,
+      "normalized_length": 9,
+      "changes": {
+        "nfc_changed": 0,
+        "width_changed": 1,
+        "punct_changed": 0,
+        "script_changed": 0,
+        "whitespace_changed": 0
+      },
+      "quality_score": 85.0,
+      "metrics": {
+        "length": 9,
+        "alnum": 8,
+        "han": 8,
+        "han_ratio": 1.0,
+        "repeat_excess": 5,
+        "unusual_chars": 0,
+        "penalties": {
+          "short": 0.0,
+          "low_han_ratio": 0.0,
+          "repeated_chars": 15.0,
+          "control_chars": 0.0,
+          "sensitive": 0.0,
+          "no_alnum": 0.0
+        }
+      },
+      "sensitive_hits": [],
+      "status": "kept",
+      "output_line": 7,
+      "masked": false
+    },
+    {
+      "id": 10,
+      "source": "a.txt",
+      "line": 10,
+      "original_length": 3,
+      "normalized_length": 3,
+      "changes": {
+        "nfc_changed": 0,
+        "width_changed": 0,
+        "punct_changed": 0,
+        "script_changed": 0,
+        "whitespace_changed": 0
+      },
+      "quality_score": 10.0,
+      "metrics": {
+        "length": 3,
+        "alnum": 0,
+        "han": 0,
+        "han_ratio": 0.0,
+        "repeat_excess": 0,
+        "unusual_chars": 0,
+        "penalties": {
+          "short": 20.0,
+          "low_han_ratio": 30.0,
+          "repeated_chars": 0.0,
+          "control_chars": 0.0,
+          "sensitive": 0.0,
+          "no_alnum": 40.0
+        }
+      },
+      "sensitive_hits": [],
+      "status": "low_quality"
+    },
+    {
+      "id": 11,
+      "source": "a.txt",
+      "line": 11,
+      "original_length": 11,
+      "normalized_length": 11,
+      "changes": {
+        "nfc_changed": 0,
+        "width_changed": 0,
+        "punct_changed": 1,
+        "script_changed": 8,
+        "whitespace_changed": 0
+      },
+      "quality_score": 100.0,
+      "metrics": {
+        "length": 11,
+        "alnum": 10,
+        "han": 10,
+        "han_ratio": 1.0,
+        "repeat_excess": 0,
+        "unusual_chars": 0,
+        "penalties": {
+          "short": 0.0,
+          "low_han_ratio": 0.0,
+          "repeated_chars": 0.0,
+          "control_chars": 0.0,
+          "sensitive": 0.0,
+          "no_alnum": 0.0
+        }
+      },
+      "sensitive_hits": [],
+      "status": "kept",
+      "output_line": 8,
+      "masked": false
+    },
+    {
+      "id": 12,
+      "source": "sub/b.jsonl",
+      "line": 1,
+      "original_length": 28,
+      "normalized_length": 28,
+      "changes": {
+        "nfc_changed": 0,
+        "width_changed": 0,
+        "punct_changed": 1,
+        "script_changed": 0,
+        "whitespace_changed": 0
+      },
+      "quality_score": 100.0,
+      "metrics": {
+        "length": 28,
+        "alnum": 27,
+        "han": 27,
+        "han_ratio": 1.0,
+        "repeat_excess": 0,
+        "unusual_chars": 0,
+        "penalties": {
+          "short": 0.0,
+          "low_han_ratio": 0.0,
+          "repeated_chars": 0.0,
+          "control_chars": 0.0,
+          "sensitive": 0.0,
+          "no_alnum": 0.0
+        }
+      },
+      "sensitive_hits": [],
+      "status": "exact_duplicate",
+      "duplicate_of": 4,
+      "similarity": 1.0
+    },
+    {
+      "id": 13,
+      "source": "sub/b.jsonl",
+      "line": 2,
+      "original_length": 20,
+      "normalized_length": 20,
+      "changes": {
+        "nfc_changed": 0,
+        "width_changed": 1,
+        "punct_changed": 1,
+        "script_changed": 0,
+        "whitespace_changed": 0
+      },
+      "quality_score": 100.0,
+      "metrics": {
+        "length": 20,
+        "alnum": 18,
+        "han": 18,
+        "han_ratio": 1.0,
+        "repeat_excess": 0,
+        "unusual_chars": 0,
+        "penalties": {
+          "short": 0.0,
+          "low_han_ratio": 0.0,
+          "repeated_chars": 0.0,
+          "control_chars": 0.0,
+          "sensitive": 0.0,
+          "no_alnum": 0.0
+        }
+      },
+      "sensitive_hits": [],
+      "status": "kept",
+      "output_line": 9,
+      "masked": false
+    },
+    {
+      "id": 14,
+      "source": "sub/b.jsonl",
+      "line": 3,
+      "original_length": 13,
+      "normalized_length": 13,
+      "changes": {
+        "nfc_changed": 0,
+        "width_changed": 9,
+        "punct_changed": 0,
+        "script_changed": 0,
+        "whitespace_changed": 0
+      },
+      "quality_score": 60.0,
+      "metrics": {
+        "length": 13,
+        "alnum": 12,
+        "han": 4,
+        "han_ratio": 0.3333,
+        "repeat_excess": 0,
+        "unusual_chars": 0,
+        "penalties": {
+          "short": 0.0,
+          "low_han_ratio": 20.0,
+          "repeated_chars": 0.0,
+          "control_chars": 0.0,
+          "sensitive": 20.0,
+          "no_alnum": 0.0
+        }
+      },
+      "sensitive_hits": [
+        {
+          "word": "测试词",
+          "start": 0,
+          "end": 3
+        },
+        {
+          "word": "test_flag",
+          "start": 4,
+          "end": 13
+        }
+      ],
+      "status": "kept",
+      "output_line": 10,
+      "masked": true
+    },
+    {
+      "id": 15,
+      "source": "sub/b.jsonl",
+      "line": 4,
+      "status": "invalid",
+      "reason": "missing_or_nonstring_field"
+    },
+    {
+      "id": 16,
+      "source": "sub/b.jsonl",
+      "line": 5,
+      "status": "invalid",
+      "reason": "invalid_json"
+    },
+    {
+      "id": 17,
+      "source": "sub/b.jsonl",
+      "line": 6,
+      "original_length": 12,
+      "normalized_length": 12,
+      "changes": {
+        "nfc_changed": 0,
+        "width_changed": 0,
+        "punct_changed": 1,
+        "script_changed": 0,
+        "whitespace_changed": 1
+      },
+      "quality_score": 100.0,
+      "metrics": {
+        "length": 12,
+        "alnum": 10,
+        "han": 10,
+        "han_ratio": 1.0,
+        "repeat_excess": 0,
+        "unusual_chars": 0,
+        "penalties": {
+          "short": 0.0,
+          "low_han_ratio": 0.0,
+          "repeated_chars": 0.0,
+          "control_chars": 0.0,
+          "sensitive": 0.0,
+          "no_alnum": 0.0
+        }
+      },
+      "sensitive_hits": [],
+      "status": "kept",
+      "output_line": 11,
+      "masked": false
+    },
+    {
+      "id": 18,
+      "source": "sub/b.jsonl",
+      "line": 7,
+      "original_length": 30,
+      "normalized_length": 30,
+      "changes": {
+        "nfc_changed": 0,
+        "width_changed": 0,
+        "punct_changed": 0,
+        "script_changed": 0,
+        "whitespace_changed": 0
+      },
+      "quality_score": 76.52,
+      "metrics": {
+        "length": 30,
+        "alnum": 23,
+        "han": 5,
+        "han_ratio": 0.2174,
+        "repeat_excess": 0,
+        "unusual_chars": 0,
+        "penalties": {
+          "short": 0.0,
+          "low_han_ratio": 23.48,
+          "repeated_chars": 0.0,
+          "control_chars": 0.0,
+          "sensitive": 0.0,
+          "no_alnum": 0.0
+        }
+      },
+      "sensitive_hits": [],
+      "status": "kept",
+      "output_line": 12,
+      "masked": false
+    },
+    {
+      "id": 19,
+      "source": "sub/b.jsonl",
+      "line": 8,
+      "status": "invalid",
+      "reason": "missing_or_nonstring_field"
+    },
+    {
+      "id": 20,
+      "source": "sub/b.jsonl",
+      "line": 9,
+      "status": "invalid",
+      "reason": "invalid_unicode"
+    },
+    {
+      "id": 21,
+      "source": "sub/c.txt",
+      "line": 1,
+      "original_length": 21,
+      "normalized_length": 21,
+      "changes": {
+        "nfc_changed": 0,
+        "width_changed": 1,
+        "punct_changed": 1,
+        "script_changed": 0,
+        "whitespace_changed": 0
+      },
+      "quality_score": 92.94,
+      "metrics": {
+        "length": 21,
+        "alnum": 17,
+        "han": 13,
+        "han_ratio": 0.7647,
+        "repeat_excess": 0,
+        "unusual_chars": 0,
+        "penalties": {
+          "short": 0.0,
+          "low_han_ratio": 7.06,
+          "repeated_chars": 0.0,
+          "control_chars": 0.0,
+          "sensitive": 0.0,
+          "no_alnum": 0.0
+        }
+      },
+      "sensitive_hits": [],
+      "status": "kept",
+      "output_line": 13,
+      "masked": false
+    },
+    {
+      "id": 22,
+      "source": "sub/c.txt",
+      "line": 2,
+      "status": "invalid",
+      "reason": "invalid_utf8"
+    },
+    {
+      "id": 23,
+      "source": "sub/c.txt",
+      "line": 3,
+      "original_length": 20,
+      "normalized_length": 20,
+      "changes": {
+        "nfc_changed": 0,
+        "width_changed": 0,
+        "punct_changed": 1,
+        "script_changed": 0,
+        "whitespace_changed": 0
+      },
+      "quality_score": 100.0,
+      "metrics": {
+        "length": 20,
+        "alnum": 19,
+        "han": 19,
+        "han_ratio": 1.0,
+        "repeat_excess": 0,
+        "unusual_chars": 0,
+        "penalties": {
+          "short": 0.0,
+          "low_han_ratio": 0.0,
+          "repeated_chars": 0.0,
+          "control_chars": 0.0,
+          "sensitive": 0.0,
+          "no_alnum": 0.0
+        }
+      },
+      "sensitive_hits": [],
+      "status": "kept",
+      "output_line": 14,
+      "masked": false
+    }
+  ]
+}

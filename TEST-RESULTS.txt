@@ -1,0 +1,36 @@
+Python 3.12.16
+$ python3 -m unittest discover -s tests -v
+test_invalid_configs (test_core.ConfigTests.test_invalid_configs) ... ok
+test_exact_and_near (test_core.DedupTests.test_exact_and_near) ... ok
+test_index_matches_bruteforce (test_core.DedupTests.test_index_matches_bruteforce) ... ok
+test_min_length_and_off (test_core.DedupTests.test_min_length_and_off) ... ok
+test_shingles_and_ties (test_core.DedupTests.test_shingles_and_ties) ... ok
+test_idempotent_default (test_core.NormalizeTests.test_idempotent_default) ... ok
+test_keep_invisible (test_core.NormalizeTests.test_keep_invisible) ... ok
+test_nfc_whitespace_and_control (test_core.NormalizeTests.test_nfc_whitespace_and_control) ... ok
+test_script_modes (test_core.NormalizeTests.test_script_modes) ... ok
+test_selective_width (test_core.NormalizeTests.test_selective_width) ... ok
+test_width_and_punctuation (test_core.NormalizeTests.test_width_and_punctuation) ... ok
+test_empty_and_symbols (test_core.QualityTests.test_empty_and_symbols) ... ok
+test_han_extension (test_core.QualityTests.test_han_extension) ... ok
+test_penalties_and_bounds (test_core.QualityTests.test_penalties_and_bounds) ... ok
+test_perfect (test_core.QualityTests.test_perfect) ... ok
+test_dictionary_script (test_core.SensitiveTests.test_dictionary_script) ... ok
+test_empty_dictionary (test_core.SensitiveTests.test_empty_dictionary) ... ok
+test_normalized_ascii (test_core.SensitiveTests.test_normalized_ascii) ... ok
+test_overlapping (test_core.SensitiveTests.test_overlapping) ... ok
+test_actions_mask_drop_flag (test_pipeline.PipelineTests.test_actions_mask_drop_flag) ... ok
+test_batch_order_cross_file_and_bad_rows (test_pipeline.PipelineTests.test_batch_order_cross_file_and_bad_rows) ... ok
+test_cli_sample_and_error (test_pipeline.PipelineTests.test_cli_sample_and_error) ... ok
+test_custom_map_validation (test_pipeline.PipelineTests.test_custom_map_validation) ... ok
+test_empty_file (test_pipeline.PipelineTests.test_empty_file) ... ok
+test_html_escape_and_json_output (test_pipeline.PipelineTests.test_html_escape_and_json_output) ... ok
+test_jsonl_custom_field_and_internal_newline (test_pipeline.PipelineTests.test_jsonl_custom_field_and_internal_newline) ... ok
+test_output_inside_input_not_rescanned (test_pipeline.PipelineTests.test_output_inside_input_not_rescanned) ... ok
+test_quality_threshold_before_dedup (test_pipeline.PipelineTests.test_quality_threshold_before_dedup) ... ok
+test_refuse_input_overwrite (test_pipeline.PipelineTests.test_refuse_input_overwrite) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 0.162s
+
+OK
